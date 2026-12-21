@@ -59,14 +59,6 @@ Validated constraint tests pass for duplicate entries (`#1062`), invalid foreign
 | 7 | `v_program_target_achievement` | Programs achieving funding targets | **3 of 10** programs achieved `100.00%` (`Target Achieved`); lowest achievement is **16.67%**. |
 | 8 | `v_program_ratings` | Programs with highest average ratings | All 8 reviewed programs score **4.30–4.85 / 5.00**, led by **Pelatihan UMKM Ibu** (4.85 avg, 2 reviews). |
 
-## How to Run (phpMyAdmin / MariaDB / MySQL)
-
-1. Open **phpMyAdmin** and create a new empty database named `db_wvi` (collation: `utf8mb4_general_ci`).
-2. Select `db_wvi`, open the **Import** tab, upload **`wvi_main_data.sql`**, and click **Import** (or **Go**).
-3. After confirming all 8 tables and 121 rows are loaded, open the **SQL** or **Import** tab and run **`wvi_business_questions_queries.sql`** to create all 8 analytical views and preview their results.
-
-> **Environment:** MariaDB 10.4.32 / 10.11.19 (`InnoDB`), phpMyAdmin 5.2.1.
-
 ## Data Privacy Notice
 
 All personal identities, contact numbers, emails, addresses, and beneficiary profiles in this repository are **fully anonymized/synthetic** for academic purposes while preserving realistic business workflows and relational constraints.
