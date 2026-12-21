@@ -2,9 +2,8 @@
 
 A relational database design and implementation project for managing donations, earmarked fund pools, partner NGOs, humanitarian programs, beneficiary allocations, and donor reviews for **Wahana Visi Indonesia (WVI)**.
 
-Developed as a Final Project for the **Database Design** course (2026).
+Developed as a Final Project for the **Database Design** course.
 
----
 
 ## Background & Objectives
 
