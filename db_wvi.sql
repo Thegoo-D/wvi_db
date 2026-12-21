@@ -22,7 +22,9 @@ SET time_zone = "+00:00";
 --
 
 -- --------------------------------------------------------
-
+-- --------------------------------------------------------
+-- MAIN QUERIES FOR WVI DATABSE
+-- --------------------------------------------------------
 --
 -- Table structure for table `allocates`
 --
@@ -334,7 +336,9 @@ CREATE TABLE `v_beneficiary_funding` (
 );
 
 -- --------------------------------------------------------
-
+-- --------------------------------------------------------
+-- QUERIES TO ANSWER BUSINESS QUESTIONS
+-- --------------------------------------------------------
 --
 -- Stand-in structure for view `v_fund_donation_summary`
 -- (See below for the actual view)
