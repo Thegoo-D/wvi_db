@@ -31,19 +31,6 @@ The database `db_wvi` is normalized to **Third Normal Form (3NF)** using the `In
 | `program_review` | Transaction | 20 | Donor ratings (`1.0`–`5.0`) and feedback (maximum one review per donor per program). |
 | **Total** | **8 Tables** | **121** | Anonymized Q4 2026 synthetic dataset. |
 
-## Business Rules & Integrity Constraints
-
-Core business rules enforced at the database level include:
-
-- **Positive amounts:** Donation amounts, allocation amounts, and program funding targets must be greater than `0` (`CHECK`).
-- **Valid email & uniqueness:** Every donor requires a unique email (`NOT NULL`, `UNIQUE`); transaction references and NGO registration numbers are also `UNIQUE`.
-- **Child age limit:** Beneficiary age must be between `0` and `18` (`CHECK`).
-- **Controlled statuses:** Payment status (`Pending`, `Success`, `Failed`), sponsorship status (`Available`, `Sponsored`), and program status (`Planned`, `In Progress`, `Finished`) use `ENUM` with `DEFAULT` values.
-- **Referential integrity:** Foreign keys link all transaction tables to parent master tables with `ON DELETE RESTRICT` and `ON UPDATE CASCADE`.
-- **Review integrity:** Ratings are restricted to `1.0`–`5.0` (`CHECK`) with `UNIQUE (benefactor_id, program_id)`.
-
-Validated constraint tests pass for duplicate entries (`#1062`), invalid foreign keys (`#1452`), invalid check values (`#4025`), restricted parent deletion (`#1451`), and default status assignment.
-
 ## Business Question Views & Key Insights
 
 `wvi_business_questions_queries.sql` defines 8 reusable SQL Views and previews their outputs:
