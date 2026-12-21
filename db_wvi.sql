@@ -321,7 +321,9 @@ INSERT INTO `program_review` (`review_id`, `benefactor_id`, `program_id`, `ratin
 (20, 10, 10, 4.3, 'Koleksi buku taman baca cukup lengkap.', '2026-12-09');
 
 -- --------------------------------------------------------
-
+-- --------------------------------------------------------
+-- QUERIES TO ANSWER BUSINESS QUESTIONS
+-- --------------------------------------------------------
 --
 -- Stand-in structure for view `v_beneficiary_funding`
 -- (See below for the actual view)
@@ -335,9 +337,6 @@ CREATE TABLE `v_beneficiary_funding` (
 ,`total_received` decimal(37,2)
 );
 
--- --------------------------------------------------------
--- --------------------------------------------------------
--- QUERIES TO ANSWER BUSINESS QUESTIONS
 -- --------------------------------------------------------
 --
 -- Stand-in structure for view `v_fund_donation_summary`
